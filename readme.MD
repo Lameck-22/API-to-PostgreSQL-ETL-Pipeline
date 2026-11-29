@@ -310,8 +310,8 @@ However, further improvements could include:
 
 ## Conclusion
 
-This project demonstrates a basic end-to-end ETL pipeline that extracts data from a REST API, transforms and validates the records using Python, and loads them into PostgreSQL.
+This repository showcases a complete, foundational ETL pipeline that pulls data from a REST API, processes and validates the records in Python, and stores them in a PostgreSQL database.
+It serves as a hands-on starting point for mastering API consumption, data sanitization, SQL execution, database administration, and end-to-end data engineering workflows.
+Core skills & concepts covered: REST API ingestion, data transformation and validation with Python, PostgreSQL integration, UPSERT operations, database connection handling, and ETL architecture
 
-It provides a practical foundation for learning API integration, data cleaning, SQL operations, database management, and ETL pipeline development.
 
-**Key concepts demonstrated:** API extraction, Python data transformation, validation, PostgreSQL, UPSERT, database connectivity, and ETL workflow design.
