@@ -193,7 +193,7 @@ pip install requests psycopg2-binary python-dotenv
 
 ### 5. Configure environment variables
 
-Create a `.env` file in the project root directory.
+Create a `.env` file in the project root directory. This holds your sensitive details.
 
 Add your PostgreSQL connection string:
 
