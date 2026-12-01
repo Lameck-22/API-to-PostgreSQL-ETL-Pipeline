@@ -156,13 +156,13 @@ etl/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/Lameck-22/API-to-PostgreSQL-ETL-Pipeline.git
 ```
 
 Navigate into the project directory:
 
 ```bash
-cd your-repository
+cd API-to-PostgreSQL-ETL-Pipeline
 ```
 
 ### 2. Create a virtual environment
